@@ -1,13 +1,18 @@
 name: WEXUS-GUARD
-version: 1.0.0
+version: 2.0.0
 main: tr.wexus.guard.WexusGuard
-api-version: '1.21'
-description: Java heap izleme ve yonetici uyari eklentisi
+api-version: '26.1'
+folia-supported: true
+description: WexusSMP web magaza koprusu ve Java heap izleme eklentisi
+softdepend: [PlaceholderAPI]
 commands:
   wexusram:
     description: Java heap kullanimini gosterir
     usage: /wexusram
     permission: wexusguard.status
+  magaza:
+    description: WexusSMP magaza giris kodunu olusturur
+    usage: /magaza
 permissions:
   wexusguard.status:
     description: Java heap durumunu goruntuleme izni

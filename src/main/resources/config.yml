@@ -1,4 +1,15 @@
-# WEXUS-GUARD ayarlari
+# WEXUS-GUARD / WexusSMP magaza koprusu
+# Render'daki API_KEY ile ayni gizli degeri buraya yaz.
+api-base-url: "https://wexus-magaza.onrender.com"
+store-url: "https://wexus-magaza.onrender.com/"
+api-key: "CHANGE_ME"
+
+# PlaceholderAPI gereklidir. Ornek: Vault + PlaceholderAPI, PlayerPoints + PlaceholderAPI.
+# PlaceholderAPI yoksa veya placeholder taninmazsa ilgili deger 0 gonderilir.
+money-placeholder: "%vault_eco_balance%"
+crystal-placeholder: "%playerpoints_points%"
+
+# Java heap izleme
 check-interval-seconds: 10
 warning-percent: 80.0
 critical-percent: 92.0
