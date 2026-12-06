@@ -1,0 +1,14 @@
+name: WEXUS-GUARD
+version: 1.0.0
+main: tr.wexus.guard.WexusGuard
+api-version: '1.21'
+description: Java heap izleme ve yonetici uyari eklentisi
+commands:
+  wexusram:
+    description: Java heap kullanimini gosterir
+    usage: /wexusram
+    permission: wexusguard.status
+permissions:
+  wexusguard.status:
+    description: Java heap durumunu goruntuleme izni
+    default: op
