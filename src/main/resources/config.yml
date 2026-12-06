@@ -1,0 +1,5 @@
+# WEXUS-GUARD ayarlari
+check-interval-seconds: 10
+warning-percent: 80.0
+critical-percent: 92.0
+warning-cooldown-seconds: 60
